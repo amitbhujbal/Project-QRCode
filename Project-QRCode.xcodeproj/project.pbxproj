@@ -1,0 +1,634 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		563CFCF82F50055F00FD0ED8 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 563CFCF62F50055E00FD0ED8 /* README.md */; };
+		563CFCF92F50055F00FD0ED8 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 563CFCF72F50055E00FD0ED8 /* LICENSE */; };
+		564C461A2F4EF8B50048700C /* ScanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 564C46192F4EF8B50048700C /* ScanViewController.swift */; };
+		5681ED542F4EEB1C002C3527 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5681ED532F4EEB1C002C3527 /* AppDelegate.swift */; };
+		5681ED562F4EEB1C002C3527 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5681ED552F4EEB1C002C3527 /* SceneDelegate.swift */; };
+		5681ED582F4EEB1C002C3527 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5681ED572F4EEB1C002C3527 /* ViewController.swift */; };
+		5681ED5B2F4EEB1C002C3527 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 5681ED592F4EEB1C002C3527 /* Main.storyboard */; };
+		5681ED5D2F4EEB1E002C3527 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5681ED5C2F4EEB1E002C3527 /* Assets.xcassets */; };
+		5681ED602F4EEB1E002C3527 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 5681ED5E2F4EEB1E002C3527 /* LaunchScreen.storyboard */; };
+		5681ED6B2F4EEB1E002C3527 /* Project_QRCodeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5681ED6A2F4EEB1E002C3527 /* Project_QRCodeTests.swift */; };
+		5681ED752F4EEB1E002C3527 /* Project_QRCodeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5681ED742F4EEB1E002C3527 /* Project_QRCodeUITests.swift */; };
+		5681ED772F4EEB1E002C3527 /* Project_QRCodeUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5681ED762F4EEB1E002C3527 /* Project_QRCodeUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5681ED672F4EEB1E002C3527 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5681ED482F4EEB1C002C3527 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5681ED4F2F4EEB1C002C3527;
+			remoteInfo = "Project-QRCode";
+		};
+		5681ED712F4EEB1E002C3527 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5681ED482F4EEB1C002C3527 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5681ED4F2F4EEB1C002C3527;
+			remoteInfo = "Project-QRCode";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		563CFCF62F50055E00FD0ED8 /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		563CFCF72F50055E00FD0ED8 /* LICENSE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		564C46192F4EF8B50048700C /* ScanViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanViewController.swift; sourceTree = "<group>"; };
+		5681ED502F4EEB1C002C3527 /* Project-QRCode.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Project-QRCode.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5681ED532F4EEB1C002C3527 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		5681ED552F4EEB1C002C3527 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		5681ED572F4EEB1C002C3527 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		5681ED5A2F4EEB1C002C3527 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		5681ED5C2F4EEB1E002C3527 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5681ED5F2F4EEB1E002C3527 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		5681ED612F4EEB1E002C3527 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		5681ED662F4EEB1E002C3527 /* Project-QRCodeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Project-QRCodeTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5681ED6A2F4EEB1E002C3527 /* Project_QRCodeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project_QRCodeTests.swift; sourceTree = "<group>"; };
+		5681ED702F4EEB1E002C3527 /* Project-QRCodeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Project-QRCodeUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5681ED742F4EEB1E002C3527 /* Project_QRCodeUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project_QRCodeUITests.swift; sourceTree = "<group>"; };
+		5681ED762F4EEB1E002C3527 /* Project_QRCodeUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Project_QRCodeUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5681ED4D2F4EEB1C002C3527 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5681ED632F4EEB1E002C3527 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5681ED6D2F4EEB1E002C3527 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5681ED472F4EEB1C002C3527 = {
+			isa = PBXGroup;
+			children = (
+				563CFCF72F50055E00FD0ED8 /* LICENSE */,
+				563CFCF62F50055E00FD0ED8 /* README.md */,
+				5681ED522F4EEB1C002C3527 /* Project-QRCode */,
+				5681ED692F4EEB1E002C3527 /* Project-QRCodeTests */,
+				5681ED732F4EEB1E002C3527 /* Project-QRCodeUITests */,
+				5681ED512F4EEB1C002C3527 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5681ED512F4EEB1C002C3527 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5681ED502F4EEB1C002C3527 /* Project-QRCode.app */,
+				5681ED662F4EEB1E002C3527 /* Project-QRCodeTests.xctest */,
+				5681ED702F4EEB1E002C3527 /* Project-QRCodeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5681ED522F4EEB1C002C3527 /* Project-QRCode */ = {
+			isa = PBXGroup;
+			children = (
+				5681ED532F4EEB1C002C3527 /* AppDelegate.swift */,
+				5681ED552F4EEB1C002C3527 /* SceneDelegate.swift */,
+				5681ED572F4EEB1C002C3527 /* ViewController.swift */,
+				564C46192F4EF8B50048700C /* ScanViewController.swift */,
+				5681ED592F4EEB1C002C3527 /* Main.storyboard */,
+				5681ED5C2F4EEB1E002C3527 /* Assets.xcassets */,
+				5681ED5E2F4EEB1E002C3527 /* LaunchScreen.storyboard */,
+				5681ED612F4EEB1E002C3527 /* Info.plist */,
+			);
+			path = "Project-QRCode";
+			sourceTree = "<group>";
+		};
+		5681ED692F4EEB1E002C3527 /* Project-QRCodeTests */ = {
+			isa = PBXGroup;
+			children = (
+				5681ED6A2F4EEB1E002C3527 /* Project_QRCodeTests.swift */,
+			);
+			path = "Project-QRCodeTests";
+			sourceTree = "<group>";
+		};
+		5681ED732F4EEB1E002C3527 /* Project-QRCodeUITests */ = {
+			isa = PBXGroup;
+			children = (
+				5681ED742F4EEB1E002C3527 /* Project_QRCodeUITests.swift */,
+				5681ED762F4EEB1E002C3527 /* Project_QRCodeUITestsLaunchTests.swift */,
+			);
+			path = "Project-QRCodeUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5681ED4F2F4EEB1C002C3527 /* Project-QRCode */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5681ED7A2F4EEB1E002C3527 /* Build configuration list for PBXNativeTarget "Project-QRCode" */;
+			buildPhases = (
+				5681ED4C2F4EEB1C002C3527 /* Sources */,
+				5681ED4D2F4EEB1C002C3527 /* Frameworks */,
+				5681ED4E2F4EEB1C002C3527 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Project-QRCode";
+			productName = "Project-QRCode";
+			productReference = 5681ED502F4EEB1C002C3527 /* Project-QRCode.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5681ED652F4EEB1E002C3527 /* Project-QRCodeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5681ED7D2F4EEB1E002C3527 /* Build configuration list for PBXNativeTarget "Project-QRCodeTests" */;
+			buildPhases = (
+				5681ED622F4EEB1E002C3527 /* Sources */,
+				5681ED632F4EEB1E002C3527 /* Frameworks */,
+				5681ED642F4EEB1E002C3527 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5681ED682F4EEB1E002C3527 /* PBXTargetDependency */,
+			);
+			name = "Project-QRCodeTests";
+			productName = "Project-QRCodeTests";
+			productReference = 5681ED662F4EEB1E002C3527 /* Project-QRCodeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5681ED6F2F4EEB1E002C3527 /* Project-QRCodeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5681ED802F4EEB1E002C3527 /* Build configuration list for PBXNativeTarget "Project-QRCodeUITests" */;
+			buildPhases = (
+				5681ED6C2F4EEB1E002C3527 /* Sources */,
+				5681ED6D2F4EEB1E002C3527 /* Frameworks */,
+				5681ED6E2F4EEB1E002C3527 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5681ED722F4EEB1E002C3527 /* PBXTargetDependency */,
+			);
+			name = "Project-QRCodeUITests";
+			productName = "Project-QRCodeUITests";
+			productReference = 5681ED702F4EEB1E002C3527 /* Project-QRCodeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5681ED482F4EEB1C002C3527 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					5681ED4F2F4EEB1C002C3527 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					5681ED652F4EEB1E002C3527 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 5681ED4F2F4EEB1C002C3527;
+					};
+					5681ED6F2F4EEB1E002C3527 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 5681ED4F2F4EEB1C002C3527;
+					};
+				};
+			};
+			buildConfigurationList = 5681ED4B2F4EEB1C002C3527 /* Build configuration list for PBXProject "Project-QRCode" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5681ED472F4EEB1C002C3527;
+			productRefGroup = 5681ED512F4EEB1C002C3527 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5681ED4F2F4EEB1C002C3527 /* Project-QRCode */,
+				5681ED652F4EEB1E002C3527 /* Project-QRCodeTests */,
+				5681ED6F2F4EEB1E002C3527 /* Project-QRCodeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5681ED4E2F4EEB1C002C3527 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5681ED602F4EEB1E002C3527 /* LaunchScreen.storyboard in Resources */,
+				5681ED5D2F4EEB1E002C3527 /* Assets.xcassets in Resources */,
+				563CFCF82F50055F00FD0ED8 /* README.md in Resources */,
+				5681ED5B2F4EEB1C002C3527 /* Main.storyboard in Resources */,
+				563CFCF92F50055F00FD0ED8 /* LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5681ED642F4EEB1E002C3527 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5681ED6E2F4EEB1E002C3527 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5681ED4C2F4EEB1C002C3527 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5681ED582F4EEB1C002C3527 /* ViewController.swift in Sources */,
+				5681ED542F4EEB1C002C3527 /* AppDelegate.swift in Sources */,
+				5681ED562F4EEB1C002C3527 /* SceneDelegate.swift in Sources */,
+				564C461A2F4EF8B50048700C /* ScanViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5681ED622F4EEB1E002C3527 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5681ED6B2F4EEB1E002C3527 /* Project_QRCodeTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5681ED6C2F4EEB1E002C3527 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5681ED772F4EEB1E002C3527 /* Project_QRCodeUITestsLaunchTests.swift in Sources */,
+				5681ED752F4EEB1E002C3527 /* Project_QRCodeUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5681ED682F4EEB1E002C3527 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5681ED4F2F4EEB1C002C3527 /* Project-QRCode */;
+			targetProxy = 5681ED672F4EEB1E002C3527 /* PBXContainerItemProxy */;
+		};
+		5681ED722F4EEB1E002C3527 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5681ED4F2F4EEB1C002C3527 /* Project-QRCode */;
+			targetProxy = 5681ED712F4EEB1E002C3527 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		5681ED592F4EEB1C002C3527 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				5681ED5A2F4EEB1C002C3527 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		5681ED5E2F4EEB1E002C3527 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				5681ED5F2F4EEB1E002C3527 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		5681ED782F4EEB1E002C3527 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5681ED792F4EEB1E002C3527 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5681ED7B2F4EEB1E002C3527 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3DAWU44K9D;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Project-QRCode/Info.plist";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This app saves edited images to your photo library.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.amitbhujbal.Project-QRCode";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		5681ED7C2F4EEB1E002C3527 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3DAWU44K9D;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Project-QRCode/Info.plist";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This app saves edited images to your photo library.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.amitbhujbal.Project-QRCode";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		5681ED7E2F4EEB1E002C3527 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3DAWU44K9D;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.amitbhujbal.Project-QRCodeTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Project-QRCode.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Project-QRCode";
+			};
+			name = Debug;
+		};
+		5681ED7F2F4EEB1E002C3527 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3DAWU44K9D;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.amitbhujbal.Project-QRCodeTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Project-QRCode.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Project-QRCode";
+			};
+			name = Release;
+		};
+		5681ED812F4EEB1E002C3527 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3DAWU44K9D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.amitbhujbal.Project-QRCodeUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Project-QRCode";
+			};
+			name = Debug;
+		};
+		5681ED822F4EEB1E002C3527 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 3DAWU44K9D;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.amitbhujbal.Project-QRCodeUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Project-QRCode";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5681ED4B2F4EEB1C002C3527 /* Build configuration list for PBXProject "Project-QRCode" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5681ED782F4EEB1E002C3527 /* Debug */,
+				5681ED792F4EEB1E002C3527 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5681ED7A2F4EEB1E002C3527 /* Build configuration list for PBXNativeTarget "Project-QRCode" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5681ED7B2F4EEB1E002C3527 /* Debug */,
+				5681ED7C2F4EEB1E002C3527 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5681ED7D2F4EEB1E002C3527 /* Build configuration list for PBXNativeTarget "Project-QRCodeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5681ED7E2F4EEB1E002C3527 /* Debug */,
+				5681ED7F2F4EEB1E002C3527 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5681ED802F4EEB1E002C3527 /* Build configuration list for PBXNativeTarget "Project-QRCodeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5681ED812F4EEB1E002C3527 /* Debug */,
+				5681ED822F4EEB1E002C3527 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5681ED482F4EEB1C002C3527 /* Project object */;
+}
