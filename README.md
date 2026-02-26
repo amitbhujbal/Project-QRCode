@@ -13,10 +13,12 @@ A simple iOS app to generate, scan, import, and export QR codes.
 - Convert QR code back to text
 - Export QR code to Photos
 
-## Requirements
-
-- iOS 15+
-- Xcode 15+
+## Technical Details
+- Built with Swift
+- Uses UIKit, AVFoundation, and CoreImage for QR generation and scanning
+- Handles QR image import/export with Photos framework
+- Supports iOS 15+
+- Developed using Xcode 15+
 
 ## Author
 
